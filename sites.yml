@@ -3489,6 +3489,16 @@ sites:
     maintainers:
       - "[Royal Oakes](mailto:soakes@wisc.edu)"
 
+  - name: "VolkCell"
+    id: "VolkCell"
+    url: "https://www.volkcell.com/fiji/"
+    description: >-
+      [VolkCell](https://imagej.net/plugins/volkcell) counts the cells in the image open in Fiji
+      with the VolkCell image analysis service and adds the outlines to the ROI Manager.
+      Needs a VolkCell API key; a free monthly image allowance is included.
+    maintainers:
+      - "[VolkCell](https://www.volkcell.com/fiji-plugin)"
+
   - name: "Volumetric Tissue Exploration and Analysis"
     id: "ICBM-IUPUI"
     url: "https://sites.imagej.net/ICBM-IUPUI/"

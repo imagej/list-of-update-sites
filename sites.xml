@@ -2054,6 +2054,12 @@ The [[Updater]] has a convenient ''Manage update sites'' dialog that is populate
 |Royal Oakes
 
 |- valign=&quot;top&quot;
+|'''VolkCell'''
+|https://www.volkcell.com/fiji/
+|VolkCell counts the cells in the image open in Fiji with the VolkCell image analysis service and adds the outlines to the ROI Manager. Needs a VolkCell API key; a free monthly image allowance is included.
+|VolkCell
+
+|- valign=&quot;top&quot;
 |'''Volumetric Tissue Exploration and Analysis'''
 |https://sites.imagej.net/ICBM-IUPUI/
 |VTEA is an interactive tool for 3D tissue cytometry built on ImageJ.
