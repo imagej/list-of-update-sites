@@ -1101,6 +1101,16 @@ sites:
     maintainers:
       - "Petr Sokolov"
 
+  - name: "FigSpace"
+    id: "FigSpace"
+    url: "https://sites.imagej.net/Fig-Space/"
+    description: >-
+      [FigSpace](https://imagej.net/plugins/figspace) is an easy to use plugin 
+      for combining images and plots from various sources into carefully 
+      crafted scientific figures and exporting them as editable SVGs.
+    maintainers:
+      - "[Jerome Mutterer](https://github.com/mutterer)"
+      
   - name: "Figure Panel Builder"
     id: "FigurePanelBuilder"
     url: "https://sites.imagej.net/FigurePanelBuilder/"
