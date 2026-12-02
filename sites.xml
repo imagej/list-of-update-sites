@@ -714,6 +714,12 @@ The [[Updater]] has a convenient ''Manage update sites'' dialog that is populate
 |Petr Sokolov
 
 |- valign=&quot;top&quot;
+|'''FigSpace'''
+|https://sites.imagej.net/Fig-Space/
+|FigSpace is an easy to use plugin  for combining images and plots from various sources into carefully  crafted scientific figures and exporting them as editable SVGs.
+|Jerome Mutterer
+
+|- valign=&quot;top&quot;
 |'''Figure Panel Builder'''
 |https://sites.imagej.net/FigurePanelBuilder/
 |Figure Panel Builder is a visual ImageJ/Fiji workflow for assembling publication figures from folders and multi-series LIF containers while keeping channel appearance comparable across groups. Representative-section guidance and an all-channel, section-level quantification view support image choice, while a zoomable canvas lets users rotate and flip images and directly edit labels, scale bars, and annotations. It exports PNG, TIFF, editable SVG, full-resolution panels, and auditable metadata and methods records.
