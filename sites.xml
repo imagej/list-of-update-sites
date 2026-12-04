@@ -402,6 +402,12 @@ The [[Updater]] has a convenient ''Manage update sites'' dialog that is populate
 |Carsten Hammer
 
 |- valign=&quot;top&quot;
+|'''CAREamics'''
+|https://sites.imagej.net/CAREamics/
+|Noise2Void self-supervised denoising training and prediction via CAREamics. Training is better suited for GPU-enabled computers.
+|Mehdi Seifi, Joran Deschamps
+
+|- valign=&quot;top&quot;
 |'''CATS'''
 |https://sites.imagej.net/CATS/
 |Context Aware Trainable Segmentation CATS
