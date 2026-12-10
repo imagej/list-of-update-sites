@@ -1,0 +1,246 @@
+# Shape cases for sites.yml, shared by this repository and the Fiji Updater.
+#
+# Each case is a small sites.yml, headed by a line of the form
+#
+#   ### updater=<silent|info|warn|error> [sites=<n>] validator=<pass|fail>: <title>
+#
+# saying what the Fiji Updater does with it -- reads it without a message,
+# with information, with warnings, or not at all -- how many sites it reads,
+# and whether validate-sites.py passes it. The rule both sides check is that
+# the validator passes only what the updater reads silently.
+#
+# This file is the original. The Fiji Updater keeps a copy among its test
+# resources (core/src/test/resources/sc/fiji/updater/site/shape-cases.txt in
+# fiji/fiji-updater), refreshed along with its copy of sites.yml.
+#
+#   python3 validate-sites.py --cases tests/shape-cases.txt
+
+### updater=silent sites=2 validator=pass: the canonical shape
+sites:
+  - name: "A"
+    id: "A"
+    url: "https://a.example/"
+    obsolete: true
+    description: >-
+      A site, described over
+      two lines.
+    maintainers:
+      - "[Somebody](https://example.org/somebody)"
+      - "Somebody Else"
+
+  - name: "B"
+    id: "B"
+    url: "https://b.example/"
+    description: >-
+      Another.
+    maintainers:
+      - "Nobody"
+
+### updater=silent sites=1 validator=pass: comments on lines of their own
+# Before the list.
+sites:
+  # Before an entry.
+  - name: "A"
+    id: "A"
+    # Between keys.
+    url: "https://a.example/"
+    description: >-
+      A site.
+    maintainers:
+      # Among maintainers.
+      - "Somebody"
+
+### updater=silent sites=1 validator=pass: a '#' inside a value is not a comment
+sites:
+  - name: "C# Tools #1"
+    id: "CSharp"
+    url: "https://c.example/#anchor"
+    description: >-
+      A description with a line that starts with a hash:
+      # this is text, not a comment.
+    maintainers:
+      - "Somebody #2"
+
+### updater=silent sites=1 validator=fail: end-of-line comments (style)
+sites: # every site
+  - name: "A" # its name
+    id: "A"
+    url: "https://a.example/" # moved here in 2026
+    obsolete: false # still maintained
+    description: >- # what it is
+      A site.
+    maintainers: # who keeps it
+      - "Somebody" # and how to reach them
+
+### updater=silent sites=1 validator=fail: a blank line inside an entry (style)
+sites:
+  - name: "A"
+    id: "A"
+
+    url: "https://a.example/"
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+
+### updater=silent sites=2 validator=fail: entries not separated by a blank line (style)
+sites:
+  - name: "A"
+    id: "A"
+    url: "https://a.example/"
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+  - name: "B"
+    id: "B"
+    url: "https://b.example/"
+    description: >-
+      Another.
+    maintainers:
+      - "Nobody"
+
+### updater=silent sites=1 validator=fail: only the keys the updater needs
+sites:
+  - name: "A"
+    url: "https://a.example/"
+
+### updater=info sites=1 validator=fail: an unknown key in an entry
+sites:
+  - name: "A"
+    id: "A"
+    url: "https://a.example/"
+    future:
+      - "nested"
+      - "values"
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+
+### updater=info sites=1 validator=fail: an unknown key at the top level
+version: 2
+sites:
+  - name: "A"
+    id: "A"
+    url: "https://a.example/"
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+
+### updater=warn sites=1 validator=fail: an unquoted name skips the entry
+sites:
+  - name: A
+    id: "A"
+    url: "https://a.example/"
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+
+  - name: "B"
+    id: "B"
+    url: "https://b.example/"
+    description: >-
+      Another.
+    maintainers:
+      - "Nobody"
+
+### updater=warn sites=1 validator=fail: a missing url skips the entry
+sites:
+  - name: "A"
+    id: "A"
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+
+  - name: "B"
+    id: "B"
+    url: "https://b.example/"
+    description: >-
+      Another.
+    maintainers:
+      - "Nobody"
+
+### updater=warn sites=1 validator=fail: an escape the updater does not know skips the entry
+sites:
+  - name: "\u0041"
+    id: "A"
+    url: "https://a.example/"
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+
+  - name: "B"
+    id: "B"
+    url: "https://b.example/"
+    description: >-
+      Another.
+    maintainers:
+      - "Nobody"
+
+### updater=warn sites=1 validator=fail: tab indentation skips the entry
+sites:
+  - name: "A"
+	id: "A"
+    url: "https://a.example/"
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+
+  - name: "B"
+    id: "B"
+    url: "https://b.example/"
+    description: >-
+      Another.
+    maintainers:
+      - "Nobody"
+
+### updater=warn sites=1 validator=fail: a malformed obsolete flag is ignored
+sites:
+  - name: "A"
+    id: "A"
+    url: "https://a.example/"
+    obsolete: yes
+    description: >-
+      A site.
+    maintainers:
+      - "Somebody"
+
+### updater=warn sites=1 validator=fail: a literal block description is ignored
+sites:
+  - name: "A"
+    id: "A"
+    url: "https://a.example/"
+    description: |
+      A site.
+    maintainers:
+      - "Somebody"
+
+### updater=warn sites=1 validator=fail: an unquoted maintainer is ignored
+sites:
+  - name: "A"
+    id: "A"
+    url: "https://a.example/"
+    description: >-
+      A site.
+    maintainers:
+      - Somebody
+
+### updater=error validator=fail: no sites list
+other:
+  - name: "A"
+    url: "https://a.example/"
+
+### updater=error validator=fail: an HTML page in its place
+<!DOCTYPE html>
+<html><body>Please log in to continue.</body></html>
+
+### updater=error validator=fail: no entry readable
+sites:
+  - name: A
+    url: https://a.example/

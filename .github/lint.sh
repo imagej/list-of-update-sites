@@ -37,3 +37,6 @@ else
 	git diff --no-index "$tmpdir/actual" "$tmpdir/expected"
 	exit 5
 fi
+# Check the shape the Fiji Updater reads, which is narrower than YAML.
+python3 validate-sites.py || exit 6
+python3 validate-sites.py --cases tests/shape-cases.txt || exit 7
