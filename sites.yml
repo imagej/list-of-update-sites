@@ -1158,6 +1158,19 @@ sites:
       - "Stephane Rigaud"
       - "Jean-Yves Tinevez"
 
+  - name: "FilAdh"
+    id: "FilAdh"
+    url: "https://sites.imagej.net/FilAdh/"
+    description: >-
+      Deep-learning segmentation of focal adhesions and actin stress fibres,
+      with orientation-guided reconstruction of individual fibres and
+      classification into dorsal, ventral and peripheral fibres. Runs on the
+      CPU through JDLL, without Python. See
+      [GitHub](https://github.com/GolpedeRemo37/FilAdh) for documentation
+      and source code.
+    maintainers:
+      - "[Guillermo Rey-Paniagua](https://github.com/GolpedeRemo37)"
+
   - name: "Filopodyan"
     id: "Rb7777"
     url: "https://sites.imagej.net/Rb7777/"
