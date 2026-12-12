@@ -2,6 +2,7 @@ sites:
   - name: "ImageJ"
     id: "ImageJ"
     url: "https://update.imagej.net/"
+    obsolete: true
     description: >-
       Base update site for Fiji-Stable (along with Fiji and Java-8).
       No need to add this to your list of update sites;
@@ -12,6 +13,7 @@ sites:
   - name: "Fiji"
     id: "Fiji"
     url: "https://update.fiji.sc/"
+    obsolete: true
     description: >-
       Base update site for Fiji-Stable (along with ImageJ and Java-8).
       No need to add this to your list of update sites;
@@ -22,6 +24,7 @@ sites:
   - name: "ImageJ (Europe mirror)"
     id: "ImageJ-micron.ox.ac.uk"
     url: "https://downloads.micron.ox.ac.uk/fiji_update/mirrors/imagej/"
+    obsolete: true
     description: >-
       European mirror for the ImageJ update site. Replace the ImageJ
       update site with this one for faster updates in Europe.
@@ -31,6 +34,7 @@ sites:
   - name: "Fiji (Europe mirror)"
     id: "Fiji-micron.ox.ac.uk"
     url: "https://downloads.micron.ox.ac.uk/fiji_update/mirrors/fiji/"
+    obsolete: true
     description: >-
       European mirror for the Fiji update site. Replace the Fiji
       update site with this one for faster updates in Europe.
@@ -40,6 +44,7 @@ sites:
   - name: "Fiji-Legacy"
     id: "Fiji-Legacy"
     url: "https://sites.imagej.net/Fiji-Legacy/"
+    obsolete: true
     description: >-
       Restores old Fiji plugins which never made the transition to Maven, as
       well as obsolete libraries no longer used by current Fiji installations.
@@ -49,6 +54,7 @@ sites:
   - name: "Java-8"
     id: "Java-8"
     url: "https://sites.imagej.net/Java-8/"
+    obsolete: true
     description: >-
       Base update site for Fiji-Stable (along with ImageJ and Fiji).
       No need to add this to your list of update sites;
@@ -59,6 +65,7 @@ sites:
   - name: "Java-8 (Europe mirror)"
     id: "Java-8-micron.ox.ac.uk"
     url: "https://downloads.micron.ox.ac.uk/fiji_update/mirrors/java-8/"
+    obsolete: true
     description: >-
       European mirror for the Java-8 update site. Replace the Java-8
       update site with this one for faster updates in Europe.
