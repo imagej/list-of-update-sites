@@ -1800,6 +1800,17 @@ sites:
     maintainers:
       - "[Nick George](mailto:nicholas.m.george@ucdenver.edu)"
 
+  - name: "LabConstrictor"
+    id: "LabConstrictor"
+    url: "https://sites.imagej.net/LabConstrictor/"
+    description: >-
+      Run the tools of installed [LabConstrictor](https://cellmigrationlab.github.io/LabConstrictor-Site/)
+      apps (Python image analysis workflows packaged as desktop apps) from Fiji.
+      See the [Fiji guide](https://cellmigrationlab.github.io/LabConstrictor-Site/guides/fiji/).
+      ***Requires Fiji-Latest.***
+    maintainers:
+      - "[Iván Hidalgo](https://github.com/IvanHCenalmor)"
+
   - name: "Labkit"
     id: "Labkit"
     url: "https://sites.imagej.net/Labkit/"
