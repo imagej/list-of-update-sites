@@ -1261,6 +1261,15 @@ sites:
     maintainers:
       - "[Alex Hunt](https://github.com/alex1075)"
 
+  - name: "FluoroMAP"
+    id: "FluoroMAP"
+    url: "https://sites.imagej.net/FluoroMAP/"
+    description: >-
+      [FluoroMAP](https://imagej.net/plugins/fluoromap) is a comprehensive analysis
+      environment for fluorescence microscopy images.
+    maintainers:
+      - "[Joseph Irvin](https://github.com/jirvin-PhD)"
+
   - name: "FlyReg"
     id: "FlyReg"
     url: "https://sites.imagej.net/FlyReg/"
@@ -2950,6 +2959,16 @@ sites:
       [on GitHub](https://github.com/imagej/imagej-server).
     maintainers:
       - "[Curtis Rueden](https://imagej.net/people/ctrueden)"
+
+  - name: "SHOC image alignment"
+    id: "SHOC-image-alignment"
+    url: "https://sites.imagej.net/SHOC-image-alignment/"
+    description: >-
+      [SHOC](https://imagej.net/plugins/shoc) is an image alignment tool that
+      corrects deterministic, stochastic, and time-based offset in fluorescence
+      microscopy images.
+    maintainers:
+      - "[Joseph Irvin](https://github.com/jirvin-PhD)"
 
   - name: "SIMcheck"
     id: "SIMcheck"
