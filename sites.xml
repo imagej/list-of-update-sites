@@ -792,6 +792,12 @@ The [[Updater]] has a convenient ''Manage update sites'' dialog that is populate
 |Alex Hunt
 
 |- valign=&quot;top&quot;
+|'''FluoroMAP'''
+|https://sites.imagej.net/FluoroMAP/
+|FluoroMAP is a comprehensive analysis environment for fluorescence microscopy images.
+|Joseph Irvin
+
+|- valign=&quot;top&quot;
 |'''FlyReg'''
 |https://sites.imagej.net/FlyReg/
 |FlyReg is a plugin for the 3D registration of fly (drosophila) embryos.
@@ -1744,6 +1750,12 @@ The [[Updater]] has a convenient ''Manage update sites'' dialog that is populate
 |https://sites.imagej.net/Server/
 |ImageJ-server update site. See source on GitHub.
 |Curtis Rueden
+
+|- valign=&quot;top&quot;
+|'''SHOC image alignment'''
+|https://sites.imagej.net/SHOC-image-alignment/
+|SHOC is an image alignment tool that corrects deterministic, stochastic, and time-based offset in fluorescence microscopy images.
+|Joseph Irvin
 
 |- valign=&quot;top&quot;
 |'''SIMcheck'''
