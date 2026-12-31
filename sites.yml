@@ -195,6 +195,17 @@ sites:
     maintainers:
       - "[Jan Hansen](https://github.com/hansenjn/)"
 
+  - name: "AFP Importer and Exporter"
+    id: "AFP-Importer-and-Exporter"
+    url: "https://carstenartur.github.io/afp/fiji/afp/"
+    description: >-
+      [AFP Importer and Exporter](https://imagej.net/plugins/afp-importer)
+      opens Advanced Function Presentation print jobs as calibrated RGB stacks,
+      extracts embedded rasters and saves ImageJ slices as raster AFP pages.
+      Requires Java 21 or later.
+    maintainers:
+      - "[Carsten Hammer](https://github.com/carstenartur)"
+
   - name: "AIC Janelia - Course"
     id: "AICjanelia-course"
     url: "https://sites.imagej.net/AICjanelia-course/"
