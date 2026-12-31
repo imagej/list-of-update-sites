@@ -342,6 +342,12 @@ The [[Updater]] has a convenient ''Manage update sites'' dialog that is populate
 |Thorsten Wagner
 
 |- valign=&quot;top&quot;
+|'''BioSchematic'''
+|http://sites.imagej.net/BioSchematic/
+|BioSchematic helps turn ImageJ results into figures. It labels blots with lane names and size markers, places an enlarged region beside the whole image with scale bars, checks print resolution, restyles copies of native plots to set sizes, and draws a workflow diagram from a recorded macro. It also includes 659 free science icons. It runs locally and needs no account.
+|Jamie Malcolm
+
+|- valign=&quot;top&quot;
 |'''Biosensor Tools'''
 |http://sites.imagej.net/Biosensor-Tools/
 |A comprehensive ImageJ/Fiji toolkit designed for fluorescence time-lapse analysis. Biosensor Tools integrates essential utilities for motion alignment, AI denoising, and workflow management, with a specific focus on high-precision ratiometric data processing for genetically encoded indicators.
