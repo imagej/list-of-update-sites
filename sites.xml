@@ -1104,6 +1104,12 @@ The [[Updater]] has a convenient ''Manage update sites'' dialog that is populate
 |Nick George
 
 |- valign=&quot;top&quot;
+|'''LabConstrictor'''
+|https://sites.imagej.net/LabConstrictor/
+|Run the tools of installed LabConstrictor apps (Python image analysis workflows packaged as desktop apps) from Fiji. See the Fiji guide. Requires Fiji-Latest.
+|Iván Hidalgo
+
+|- valign=&quot;top&quot;
 |'''Labkit'''
 |https://sites.imagej.net/Labkit/
 |An advanced plugin for labeling and automatic segmentaion of Images.
