@@ -472,6 +472,19 @@ sites:
     maintainers:
       - "[Thorsten Wagner](https://imagej.net/people/thorstenwagner)"
 
+  - name: "BioSchematic"
+    id: "BioSchematic"
+    url: "https://sites.imagej.net/BioSchematic/"
+    description: >-
+      [BioSchematic](https://bioschematic.app) helps turn ImageJ results into
+      figures. It labels blots with lane names and size markers, places an
+      enlarged region beside the whole image with scale bars, checks print
+      resolution, restyles copies of native plots to set sizes, and draws a
+      workflow diagram from a recorded macro. It also includes 659 free science
+      icons. It runs locally and needs no account.
+    maintainers:
+      - "[Jamie Malcolm](https://github.com/Jay2owe)"
+
   - name: "Biosensor Tools"
     id: "Biosensor-Tools"
     url: "https://sites.imagej.net/Biosensor-Tools/"
